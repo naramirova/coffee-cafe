@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .header-menu {
+            background: url('header-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-menu">
+            <div class="mobile-menu xl:hidden lg:hidden md:hidden flex items-start justify-between p-3 ">
+                <img src="logo.png" alt="">
+                <i onclick="showmenu()" class="fa-solid fa-bars text-amber-50 text-2xl"></i>
+            </div>
+            <div id="openmenu" class="openmenu duration-300 fixed bg-black opacity-80 h-full top-0 w-[30%] p-5"
+                style="left: -100%;">
+                <ul class="text-white flex items-start flex-col gap-5 mt-12 text-sm ">
+                    <li><a href=""></a>Home</li>
+                    <li><a href=""></a>About</li>
+                    <li><a href=""></a>Coffee</li>
+                    <li><a href=""></a>Review</li>
+                    <li><a href=""></a>Blog</li>
+                    <li><a href=""></a>Pages</li>
+                </ul>
+            </div>
+            <div
+                class="desktop-menu py-3 px-3 md:py-7 md:px-7 xl:flex lg:flex md:flex hidden items-center justify-between w-[80%] mx-auto">
+                <img src="logo.png" alt="">
+                <ul class="text-amber-50 flex gap-5 ">
+                    <li><a href=""></a>Home</li>
+                    <li><a href=""></a>About</li>
+                    <li><a href=""></a>Coffee</li>
+                    <li><a href=""></a>Review</li>
+                    <li><a href=""></a>Blog</li>
+                    <li><a href=""></a>Pages</li>
+                </ul>
+
+            </div>
+            <div class="header-text py-20 px-3 md:py-14 md:px-7 text-white flex flex-col gap-5 w-[80%] mx-auto p-7">
+                <h4 class="text-lg">Now you can feel the Energy</h4>
+                <h2 class="!text-2xl md:!text-3xl lg:!text-5xl">Start your day with <br>
+                    a black Coffee</h2>
+                <a href="" class="bg-white text-black text-center text-md p-2 rounded-3xl md:w-[100px] w-[50%]  ">Buy
+                    Now</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="bg-white text-neutral-800 py-16 md:py-24 px-4 sm:px-6">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+
+                <div class="relative w-full rounded-xl overflow-hidden shadow-xl">
+                    <img src="video-bg.jpg" alt="Live coffee making process"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+                    <div class="absolute inset-0 bg-black/40 transition-colors duration-300 group-hover:bg-black/50">
+                    </div>
+
+
+                </div>
+
+                <div class="space-y-4 md:space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-600/80 block">
+                        Live Coffee Making Process.
+                    </span>
+
+                    <h2 class="text-3xl sm:text-4xl font-bold text-neutral-900 leading-tight tracking-tight">
+                        We Telecast our <br class="hidden sm:inline">Coffee Making Live
+                    </h2>
+
+                    <p class="text-sm font-semibold text-neutral-800 tracking-wide">
+                        We are here to listen from you deliver excellence
+                    </p>
+
+                    <p class="text-sm text-neutral-500 leading-relaxed font-light">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim.
+                    </p>
+
+                    <div class="pt-4">
+                        <img src="signature.png" alt="Lara Croft Signature"
+                            class="h-12 w-auto object-contain opacity-90">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="bg-white text-neutral-800 py-16 md:py-24 px-4 sm:px-6">
+            <div class="max-w-6xl mx-auto">
+
+                <!-- ЗАГОЛОВОК СЕКЦИИ -->
+                <div class="text-center space-y-3 mb-12 md:mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-neutral-900 tracking-tight">
+                        What kind of Coffee we serve for you
+                    </h2>
+                    <p class="text-sm text-neutral-400 font-light max-w-md mx-auto">
+                        Who are in extremely love with eco friendly system.
+                    </p>
+                </div>
+
+                <!-- ОСНОВНОЙ КОНТЕЙНЕР СЕТКИ (На мобильных всё в 1 колонку, на десктопе — сетка 3 колонки) -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5">
+
+                    <!-- ЛЕВАЯ ЧАСТЬ: Две вертикальные картинки (g1_3.jpg и g2_3.jpg) -->
+                    <div class="space-y-4 md:space-y-5 flex flex-col justify-between">
+                        <div class="overflow-hidden rounded-sm">
+                            <img src="g1.jpg" alt="Coffee Pouring" class="w-full h-auto object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-sm">
+                            <img src="g2.jpg" alt="Coffee Cup with Beans" class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+
+                    <!-- ПРАВАЯ ЧАСТЬ: Занимает 2/3 ширины на десктопе (grid-cols-1 md:col-span-2) -->
+                    <div class="md:col-span-2 flex flex-col justify-between gap-4 md:gap-5">
+
+                        <!-- Верхняя большая широкая картинка (g3_3.jpg) -->
+                        <div class="overflow-hidden rounded-sm w-full">
+                            <img src="g3.jpg" alt="People drinking coffee" class="w-full h-auto object-cover">
+                        </div>
+
+                        <!-- Нижний ряд из двух картинок (g4_3.jpg и g5_3.jpg) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5">
+                            <div class="overflow-hidden rounded-sm">
+                                <img src="g4.jpg" alt="Coffee Ground" class="w-full h-auto object-cover">
+                            </div>
+                            <div class="overflow-hidden rounded-sm">
+                                <img src="g5.jpg" alt="Espresso Machine" class="w-full h-auto object-cover">
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <section class="bg-[#ba8d39] text-white py-16 md:py-24 px-4 sm:px-6">
+            <div class="max-w-6xl mx-auto">
+
+                <div class="text-center space-y-3 mb-16 md:mb-20">
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight">
+                        What kind of Coffee we serve for you
+                    </h2>
+                    <p class="text-base md:text-lg font-light opacity-90 max-w-2xl mx-auto">
+                        Who are in extremely love with eco friendly system.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-20 md:mb-24">
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <img src="r1.png" alt="User"
+                                class="w-16 h-16 md:w-20 md:h-20 rounded-full object-contain shrink-0">
+
+                            <div class="space-y-1">
+                                <h3 class="text-2xl md:text-3xl font-bold">lorem ipusm</h3>
+                                <div class="text-[#f39c12] text-xl md:text-2xl tracking-tight">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="text-lg md:text-xl font-light leading-relaxed opacity-90">
+                            Accessories Here you can find the best computer accessory for your laptop, monitor, printer,
+                            scanner, speaker. Here you can find the best computer accessory for your laptop, monitor,
+                            printer, scanner, speaker.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <img src="r2.png" alt="User"
+                                class="w-16 h-16 md:w-20 md:h-20 rounded-full object-contain shrink-0">
+
+                            <div class="space-y-1">
+                                <h3 class="text-2xl md:text-3xl font-bold">lorem ipusm</h3>
+                                <div class="text-[#f39c12] text-xl md:text-2xl tracking-tight">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="text-lg md:text-xl font-light leading-relaxed opacity-90">
+                            Accessories Here you can find the best computer accessory for your laptop, monitor, printer,
+                            scanner, speaker. Here you can find the best computer accessory for your laptop, monitor,
+                            printer, scanner, speaker.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-y-12 gap-x-6 text-center md:text-center">
+
+                    <div class="space-y-2">
+                        <p class="text-7xl md:text-8xl font-extralight tracking-tight font-sans">2536</p>
+                        <p class="text-xl md:text-2xl font-light opacity-90">Happy Client</p>
+                    </div>
+
+                    <div class="space-y-2">
+                        <p class="text-7xl md:text-8xl font-extralight tracking-tight font-sans">7562</p>
+                        <p class="text-xl md:text-2xl font-light opacity-90">Total Projects</p>
+                    </div>
+
+                    <div class="space-y-2">
+                        <p class="text-7xl md:text-8xl font-extralight tracking-tight font-sans">2013</p>
+                        <p class="text-xl md:text-2xl font-light opacity-90">Cups Coffee</p>
+                    </div>
+
+                    <div class="space-y-2">
+                        <p class="text-7xl md:text-8xl font-extralight tracking-tight font-sans">10536</p>
+                        <p class="text-xl md:text-2xl font-light opacity-90">Total Submitted</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <section class="bg-white text-neutral-800 py-16 md:py-24 px-4 sm:px-6">
+            <div class="max-w-6xl mx-auto">
+
+                <div class="text-center space-y-3 mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-neutral-900 tracking-tight">
+                        Latest From Our Blog
+                    </h2>
+                    <p class="text-sm text-neutral-400 font-light max-w-md mx-auto">
+                        Who are in extremely love with eco friendly system.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+
+                    <div class="space-y-4 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="overflow-hidden rounded-sm">
+                                <img src="b1.jpg" alt="Blog Post 1"
+                                    class="w-full h-auto object-cover hover:scale-102 transition-transform duration-300">
+                            </div>
+
+                            <div class="flex items-center gap-4 text-xs font-medium">
+                                <a href="#"
+                                    class="bg-neutral-900 text-white px-4 py-1 uppercase tracking-wider rounded-full hover:bg-neutral-800 transition-colors">
+                                    Travel
+                                </a>
+                                <span class="text-neutral-400">Life-style</span>
+                            </div>
+
+                            <div class="space-y-2">
+                                <a href="#" class="block">
+                                    <h3
+                                        class="text-xl md:text-2xl font-bold text-neutral-900 hover:text-amber-600 transition-colors">
+                                        Portable Cooking Systems For Spaces
+                                    </h3>
+                                </a>
+                                <p class="text-sm text-neutral-500 leading-relaxed">
+                                    It is a wide world out there, full of experiences just waiting to be discovered.
+                                    Opportunities don't just happen, you create them.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-center gap-6 pt-2 border-t border-neutral-100 text-xs font-semibold text-neutral-700">
+
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="overflow-hidden rounded-sm">
+                                <img src="b2.jpg" alt="Blog Post 2"
+                                    class="w-full h-auto object-cover hover:scale-102 transition-transform duration-300">
+                            </div>
+
+                            <div class="flex items-center gap-4 text-xs font-medium">
+                                <a href="#"
+                                    class="bg-neutral-900 text-white px-4 py-1 uppercase tracking-wider rounded-full hover:bg-neutral-800 transition-colors">
+                                    Travel
+                                </a>
+                                <span class="text-neutral-400">Life-Style</span>
+                            </div>
+
+                            <div class="space-y-2">
+                                <a href="#" class="block">
+                                    <h3
+                                        class="text-xl md:text-2xl font-bold text-neutral-900 hover:text-amber-600 transition-colors">
+                                        Portable Cooking Systems For Spaces
+                                    </h3>
+                                </a>
+                                <p class="text-sm text-neutral-500 leading-relaxed">
+                                    It is a wide world out there, full of experiences just waiting to be discovered.
+                                    Opportunities don't just happen, you create them.
+                                </p>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer class="relative h-[300px] w-full bg-cover bg-center bg-no-repeat flex flex-col justify-between items-center"
+        style="
+        background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2)), url('footer-bg.jpg');">
+        <div class="container5 flex md:flex-row flex-col items-center w-[80%] mx-auto mt-14 gap-10 text-white">
+            <div class="md:w-[30%] w-full">
+                <h2 class="font-bold mb-5">About Us</h2>
+                <h4 class="text-sm mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
+                    incididunt ut labore
+                    dolore magna aliqua.</h4>
+                <p class="text-sm">Copyright ©2026 All rights reserved | This template is made with by Colorlib</p>
+            </div>
+            <div class="md:w-[30%] w-full">
+                <h2 class="font-bold mb-5">Newsletter</h2>
+                <h4 class="text-sm mb-5">Stay update with our latest</h4>
+                <div class="">
+                    <input type="email" placeholder="Enter Email" class="bg-white text-white h-1/2 py-1 px-1"></input><a
+                        href="" class="bg-[#b68834] text-amber-50 h-1/2 py-1 px-1"><span>→</span></a>
+                </div>
+            </div>
+            <div class="md:w-[30%] w-full">
+                <h2 class="font-bold mb-5">Follow Us</h2>
+                <h4 class="text-sm mb-5">Let us be social</h4>
+                <div class="icon">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-solid fa-basketball"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        let openmenu = document.getElementById('openmenu')
+        function showmenu() {
+            openmenu.style.left === '-100%' ? openmenu.style.left = 0 : openmenu.style.left = '-100%'
+        }
+    </script>
+</body>
+
+</html>
